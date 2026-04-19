@@ -1,5 +1,4 @@
-
- import {  simpleCalculator, Action } from './index';
+import { simpleCalculator, Action } from './index';
 
 const validCases = [
   { a: 10, b: 5, action: Action.Add, expected: 15 },

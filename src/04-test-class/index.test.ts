@@ -6,7 +6,6 @@ import {
 } from '.';
 import { random } from 'lodash';
 
-
 jest.mock('lodash', () => {
   const actualLodash = jest.requireActual<typeof import('lodash')>('lodash');
   return {
